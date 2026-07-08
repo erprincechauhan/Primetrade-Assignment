@@ -1,0 +1,6 @@
+test,statistic,p_value,interpretation
+Shapiro-Wilk (normality),0.5252253616995142,1.3728232944336841e-16,"Daily PnL is NOT normally distributed (p=1.37e-16). Non-parametric tests (Mann-Whitney, Kruskal-Wallis) are appropriate."
+Kruskal-Wallis (PnL by sentiment),13.201122856842344,0.004221250231863968,"Significant difference in daily PnL across sentiment groups (H=13.20, p=4.22e-03). Groups: Extreme Greed: n=5, Fear: n=32, Greed: n=32, Neutral: n=8."
+Spearman (sentiment_score vs Daily PnL),-0.25217456009997175,0.026930849019661886,"Weak negative correlation (rho=-0.2522, p=2.69e-02, n=77), significant at alpha=0.05."
+Spearman (sentiment_score vs Win Rate),0.0850379402217,0.4775613112457975,"Negligible positive correlation (rho=0.0850, p=4.78e-01, n=72), not significant at alpha=0.05."
+Chi-square (position_size vs sentiment),1950.2109820195242,0.0,"Position size and sentiment are NOT independent (chi2=1950.21, dof=6, p=0.00e+00). Traders significantly change position sizing across sentiment regimes."
